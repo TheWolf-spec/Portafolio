@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jhonatan | Portafolio de Desarrollador</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+    <!-- Librerías de Iconos: Devicon para Skills, Font Awesome para redes sociales -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+
+    <!-- Enlace a tu Hoja de Estilos CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ======================================== -->
+    <!--          CABECERA Y NAVEGACIÓN           -->
+    <!-- ======================================== -->
+    <header class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Jhonatan</a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#about" class="nav-link active">About Me</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#soft-skills" class="nav-link">Soft-Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#investigations" class="nav-link">Investigaciones</a></li>
+                </ul>
+                <a href="#contact" class="btn btn-contact">Contact Me</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ======================================== -->
+        <!--           SECCIÓN 1: ABOUT ME            -->
+        <!-- ======================================== -->
+        <section id="about" class="hero">
+            <div class="container hero-container">
+                <div class="hero-text animate-on-scroll">
+                    <h1>Hola, soy <span class="highlight">Jhonatan</span> <br> un Desarrollador</h1>
+                    <p>
+                        Apasionado por la tecnología y la creación de soluciones. Con un enfoque en el desarrollo web, 
+                        busco transformar ideas complejas en experiencias de usuario elegantes y funcionales.
+                    </p>
+                    <!-- REEMPLAZA "CV-Ejemplo.pdf" con el nombre de tu archivo de CV -->
+                    <a href="documents/CV.pdf" download class="btn btn-primary">Descargar CV</a>
+                </div>
+                <div class="hero-image animate-on-scroll">
+                    <!-- REEMPLAZA "perfil.jpeg" con el nombre de tu foto -->
+                    <img src="assets/perfil.jpeg" alt="Foto de perfil de Jhonatan">
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================== -->
+        <!--             SECCIÓN 2: SKILLS            -->
+        <!-- ======================================== -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <h2 class="section-title animate-on-scroll">My Skills</h2>
+                <div class="skills-map">
+                    <!-- Rama 1: Lenguajes -->
+                    <div class="skill-branch animate-on-scroll">
+                        <h3>Lenguajes de Programación</h3>
+                        <div class="skill-pills">
+                            <div class="skill-pill"><i class="devicon-javascript-plain"></i><span>JavaScript</span></div>
+                            <div class="skill-pill"><i class="devicon-python-plain"></i><span>Python</span></div>
+                        </div>
+                    </div>
+                    <!-- Rama 2: Frontend -->
+                    <div class="skill-branch animate-on-scroll">
+                        <h3>Desarrollo Frontend</h3>
+                        <div class="skill-pills">
+                            <div class="skill-pill"><i class="devicon-html5-plain"></i><span>HTML</span></div>
+                            <div class="skill-pill"><i class="devicon-css3-plain"></i><span>CSS</span></div>
+                            <div class="skill-pill"><i class="devicon-figma-plain"></i><span>Figma</span></div>
+                        </div>
+                    </div>
+                    <!-- Rama 3: Herramientas -->
+                    <div class="skill-branch animate-on-scroll">
+                        <h3>Herramientas y DevOps</h3>
+                        <div class="skill-pills">
+                            <div class="skill-pill"><i class="devicon-bash-plain"></i><span>Bash</span></div>
+                            <div class="skill-pill"><i class="devicon-github-plain"></i><span>GitHub</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================== -->
+        <!--          SECCIÓN 3: SOFT-SKILLS          -->
+        <!-- ======================================== -->
+        <section id="soft-skills" class="soft-skills-section">
+            <div class="container">
+                <h2 class="section-title animate-on-scroll">Soft-Skills</h2>
+                <div class="vine-container animate-on-scroll">
+                    <!-- La Enredadera SVG que se animará con CSS -->
+                    <svg class="vine-path" width="100%" height="100%" viewBox="0 0 1200 600" preserveAspectRatio="none">
+                        <path d="M-50,300 Q150,50 300,300 T600,550 T900,300 T1250,50"/>
+                    </svg>
+                    <!-- Nodos de Habilidades -->
+                    <div class="skill-node node-1"><span>Resolución de Problemas</span></div>
+                    <div class="skill-node node-2"><span>Comunicación Efectiva</span></div>
+                    <div class="skill-node node-3"><span>Trabajo en Equipo</span></div>
+                    <div class="skill-node node-4"><span>Adaptabilidad</span></div>
+                    <div class="skill-node node-5"><span>Gestión del Tiempo</span></div>
+                    <div class="skill-node node-6"><span>Pensamiento Crítico</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================== -->
+        <!--           SECCIÓN 4: PROYECTOS           -->
+        <!-- ======================================== -->
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <h2 class="section-title animate-on-scroll">Mis Proyectos</h2>
+                <div class="projects-grid">
+                    <!-- Tarjeta de Proyecto 1 -->
+                    <article class="project-card animate-on-scroll">
+                        <!-- REEMPLAZA "vlsm-project.jpg" con la imagen de tu proyecto -->
+                        <img src="assets/VLSM.png" alt="Captura de pantalla del proyecto VLSM">
+                        <h3>Calculadora VLSM</h3>
+                        <p>Herramienta web para simplificar el calculo de Subnetting de Mascara de Subred de Longitud Variable (VLSM) de forma eficiente</p>
+                        <div class="project-links">
+                            <a href="http://fjrg.byethost7.com/VLSM/index.html" target="_blank" class="btn btn-primary">Ver Proyecto</a>
+                            <!-- REEMPLAZA EL "#" con la URL de tu repositorio de GitHub -->
+                            <a href="https://github.com/TheWolf-spec/VLSM" target="_blank" class="btn btn-secondary">Ver Codigo</a>
+                        </div>
+                    </article>
+                    
+                    <!-- AÑADE MÁS PROYECTOS AQUÍ (copia y pega la estructura de <article>) -->
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================== -->
+        <!--        SECCIÓN 5: INVESTIGACIONES        -->
+        <!-- ======================================== -->
+        <section id="investigations" class="investigations-section">
+            <div class="container">
+                <h2 class="section-title animate-on-scroll">Investigaciones y Documentaciones</h2>
+            </div>
+            <div class="carousel">
+                <div class="carousel-track">
+                    <!-- Tarjeta de Documento 1 -->
+                    <div class="doc-card">
+                        <h4>Análisis de los Efectos de la Exposición a Pantallas en la Salud Visual de Usuarios con Astigmatismo</h4>
+                        <div class="doc-meta"><span>Autor: Jhonatan Rivera</span><span>Fecha: 2 Agos, 2025</span></div>
+                        <p>Impacto de  la luz azul de las pantallas de dispositivos digitales si represente problemas a corto plazos aunque no existen
+                        estudios concluyentes sobre daños irreversibles a largo plazo en la salud visual de personas con astigmatismo.
+                        </p>
+                        <!-- REEMPLAZA EL "#" con la ruta a tu documento PDF -->
+                        <a href="documents/investigacion_1.pdf" target="_blank" class="btn btn-primary">Ver PDF</a>
+                    </div>
+                    <!-- Tarjeta de Documento 2 -->
+                    <div class="doc-card">
+                        <h4> Proyecto-Diseño y Configuración de una Red LAN</h4>
+                        <div class="doc-meta"><span>Autor: Trabajo en Equipo</span><span>Fecha: 19 Jul, 2025</span></div>
+                        <p>Se concluye la simulacion de una red LAN  de un Hospital mediante el software Cisco Packet Tracer, se aplicacion VLANS, VLSM, Enlaces
+                            troncales y protocolos de enrutamiento estatico y dinamico (RIP y OSPF) para optimizar el rendimiento y la seguridad de la red.
+                        </p>
+                        <!-- REEMPLAZA EL "#" con la ruta a tu documento PDF -->
+                        <a href="documents/investigacion_2.pdf" target="_blank" class="btn btn-primary">Ver PDF</a>
+                    </div>
+                    
+                    <!-- <div class="doc-card">
+                        <h4> Proyecto-Diseño y Configuración de una Red LAN</h4>
+                        <div class="doc-meta"><span>Autor: Jhonatan Rivera</span><span>Fecha: 19 Jul, 2025</span></div>
+                        <p>Breve descripcion del contenido del documento, sus objetivos y los hallazgos principales de esta investigacion</p>
+                        <a href="documents/doc2.pdf" target="_blank" class="btn btn-primary">Ver Documento</a>
+                    </div> -->
+                    
+                    <!-- AÑADE MÁS DOCUMENTOS AQUÍ (copia y pega la estructura de .doc-card) -->
+
+                </div>
+            </div>
+        </section>
+        
+        <!-- ======================================== -->
+        <!--           SECCIÓN 6: CONTACTO            -->
+        <!-- ======================================== -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2 class="section-title animate-on-scroll">Hablemos</h2>
+                <p class="animate-on-scroll">Si mi perfil te interesa o tienes alguna pregunta, no dudes en contactarme a traves de estos canales</p>
+                <div class="social-links">
+                    <!-- REEMPLAZA EL "#" con tu URL de GitHub -->
+                    <a href="https://github.com/TheWolf-spec" class="social-icon animate-on-scroll" data-tooltip="Ver mi GitHub" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <!-- REEMPLAZA EL "#" con tu URL de LinkedIn -->
+                    <a href="https://www.linkedin.com/in/jhonatan-rivera-042399378/" class="social-icon animate-on-scroll" data-tooltip="Mi Perfil de LinkedIn" target="_blank">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <!-- REEMPLAZA "tu-email@example.com" con tu correo -->
+                    <a href="mailto:jriverag16@gmail.com" class="social-icon animate-on-scroll" data-tooltip="Envíame un Correo" target="_blank">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <!-- REEMPLAZA "1234567890" con tu número de WhatsApp -->
+                    <a href="https://wa.me/+59164707579" class="social-icon animate-on-scroll" data-tooltip="Chatea por WhatsApp" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ======================================== -->
+    <!--  PIE DE PÁGINA: ANIMACIÓN CORAZÓN FINAL  -->
+    <!-- ======================================== -->
+    <footer class="final-animation">
+        <!-- El lienzo donde se dibujará la animación del corazón -->
+        <canvas id="heart"></canvas>
+        <!-- El mensaje que aparecerá sobre la animación -->
+        <div class="final-message">Do It For Them</div>
+    </footer>
+    
+    <!-- Enlace a tu archivo JavaScript -->
+    <script src="js/app.js"></script>
+
+</body>
+</html>
